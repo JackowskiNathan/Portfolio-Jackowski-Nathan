@@ -1,30 +1,30 @@
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap");
 
-/* ===== PALETTE inspirée du menu de FF8 (change les couleurs ici) ===== */
+
 :root {
-  --nuit:       #060a22;  /* fond du ciel */
-  --bleu-1:     #3a53a8;  /* haut gauche des fenêtres */
-  --bleu-2:     #1e2d85;  /* milieu des fenêtres */
-  --bleu-3:     #0a1050;  /* bas droite des fenêtres */
-  --encre:      rgba(4, 8, 40, .5); /* sous-cadres plus sombres */
-  --argent:     #b9c2da;  /* bordure des fenêtres */
-  --or:         #e6cf9c;  /* libellés et éléments actifs */
-  --ciel:       #a9c4f5;  /* liens, points de la frise */
-  --blanc:      #f4f6fb;  /* texte */
-  --gris:       #aab4d4;  /* texte secondaire */
-  --trait:      rgba(207, 214, 230, .3); /* petits traits de séparation */
+  --nuit:       #060a22;  
+  --bleu-1:     #3a53a8; 
+  --bleu-2:     #1e2d85;  
+  --bleu-3:     #0a1050;  
+  --encre:      rgba(4, 8, 40, .5); 
+  --argent:     #b9c2da;
+  --or:         #e6cf9c;  
+  --ciel:       #a9c4f5;
+  --blanc:      #f4f6fb;  
+  --gris:       #aab4d4;  
+  --trait:      rgba(207, 214, 230, .3); 
 
   --titres: "Cinzel", Georgia, "Times New Roman", serif;
   --texte-font: "Nunito Sans", Arial, sans-serif;
   --largeur-menu: 280px;
 
-  /* fenêtre style FF8 : dégradé diagonal bleu -> marine */
+  
   --fenetre: linear-gradient(135deg, var(--bleu-1) 0%, var(--bleu-2) 42%, var(--bleu-3) 100%);
   --cadre:
     inset 0 0 0 1px rgba(10, 16, 80, .9),
     0 8px 24px rgba(0, 0, 0, .45);
 
-  /* variables de Pico */
+ 
   --pico-font-family: var(--texte-font);
   --pico-primary: var(--ciel);
   --pico-primary-background: var(--bleu-2);
@@ -42,7 +42,7 @@
   --pico-form-element-placeholder-color: #8e9bc6;
 }
 
-/* ===== Ciel nocturne (discret) ===== */
+
 body {
   margin: 0;
   color: var(--blanc);
@@ -62,7 +62,7 @@ body {
 a { color: var(--ciel); }
 a:hover { color: var(--blanc); }
 
-/* ===== Menu latéral : une fenêtre flottante ===== */
+
 body > header {
   position: fixed;
   top: 16px;
@@ -82,7 +82,7 @@ body > header {
   overflow-y: auto;
 }
 
-/* le titre passe au-dessus du menu */
+
 body > header h1 {
   order: -1;
   margin: 0 18px 18px;
@@ -143,7 +143,7 @@ body .menu-lateral ul {
   box-shadow: inset 3px 0 0 rgba(207, 214, 230, .6);
 }
 
-/* Onglet actif : texte doré + filet à gauche */
+
 body:has(#accueil:target) .menu-lateral a[href="#accueil"],
 body:has(#presentation:target) .menu-lateral a[href="#presentation"],
 body:has(#cv:target) .menu-lateral a[href="#cv"],
@@ -157,7 +157,7 @@ body:has(#contact:target) .menu-lateral a[href="#contact"] {
   box-shadow: inset 3px 0 0 var(--or);
 }
 
-/* ===== Contenu à droite du menu ===== */
+
 body > main {
   max-width: none;
   margin: 0 0 0 var(--largeur-menu);
@@ -172,7 +172,7 @@ body > main {
   display: block;
 }
 
-/* Fenêtre de contenu */
+
 .onglet {
   padding: 24px 32px;
   background: var(--fenetre);
@@ -207,7 +207,7 @@ body > main {
 .onglet a { color: #bcd3ff; }
 .onglet a:hover { color: var(--blanc); }
 
-/* ===== Page d'accueil ===== */
+
 .onglet#accueil {
   background: none;
   border: none;
@@ -223,7 +223,7 @@ body:not(:has(.onglet:target)) #accueil {
   min-height: calc(100vh - 64px);
 }
 
-/* sur l'accueil : pas de barre latérale, contenu centré */
+
 body:has(#accueil:target) > header,
 body:not(:has(.onglet:target)) > header {
   display: none;
@@ -257,7 +257,7 @@ body:not(:has(.onglet:target)) > main {
   line-height: 1.05;
   letter-spacing: .14em;
   text-transform: uppercase;
-  /* léger dégradé argenté */
+  /* c'est pour faire un dégradé ça */
   background: linear-gradient(180deg, #ffffff 30%, #bfcbee 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -299,7 +299,7 @@ body:not(:has(.onglet:target)) > main {
   border-bottom: 1px solid var(--trait);
 }
 
-/* menu principal de l'accueil */
+/*  pour accueil */
 body .menu-ff {
   display: block;
   margin: 0;
@@ -338,7 +338,7 @@ body .menu-ff ul {
   box-shadow: inset 3px 0 0 var(--or);
 }
 
-/* fenêtre de statut */
+/* statut */
 .statut dl {
   display: grid;
   grid-template-columns: auto 1fr;
@@ -370,7 +370,7 @@ body .menu-ff ul {
   color: var(--gris);
 }
 
-/* ===== Compétences : cartes avec logos ===== */
+/* Compétences  */
 .cartes {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
@@ -422,7 +422,7 @@ body .menu-ff ul {
   list-style: none;
 }
 
-/* ===== Parcours : frise chronologique ===== */
+/* Parcours  */
 .parcours {
   margin-left: 8px;
   padding-left: 28px;
@@ -500,7 +500,7 @@ body .menu-ff ul {
   color: var(--ciel);
 }
 
-/* ===== Contact ===== */
+/* Contact */
 .contact-mail {
   display: inline-flex;
   align-items: center;
@@ -589,7 +589,7 @@ body .menu-ff ul {
   gap: 16px;
 }
 
-/* ===== Boutons ===== */
+/* Boutons  */
 button,
 [type="submit"] {
   width: auto;
@@ -622,7 +622,7 @@ iframe {
   background: var(--bleu-3);
 }
 
-/* ===== Présentation : blocs en grille ===== */
+/* Présentation  */
 .presentation-grille {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -670,7 +670,7 @@ iframe {
 
 .passion p { margin: 0; }
 
-/* ===== Parcours : deux colonnes ===== */
+/*  Parcours separation */
 .parcours-double {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -685,7 +685,7 @@ iframe {
   border-bottom: 1px solid var(--trait);
 }
 
-/* ===== Petit écran : le menu repasse en haut ===== */
+/*  petit écran  */
 @media (max-width: 800px) {
   body > header {
     position: static;
